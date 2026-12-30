@@ -1,0 +1,42 @@
+# Local-only internal notes / rules
+AGENTS.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Obsidian / Sync conflicts
+.obsidian/
+*.sync-conflict-*
+
+# Secrets / Env
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+
+# Astro / Build output
+node_modules/
+dist/
+.astro/
+.vercel/
+
+# Lockfiles (use pnpm)
+package-lock.json
+bun.lockb
+yarn.lock
+
+# Logs / Temp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.bak
+*.log
