@@ -9,7 +9,7 @@ import { LinkPreset } from "./types/config";
 
 export const siteConfig: SiteConfig = {
 	title: "wsthtk",
-	subtitle: "工程复盘 · AI 工作流 · 随笔",
+	subtitle: "工具软件 · Agent · 思考",
 	lang: "zh_CN", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
 	themeColor: {
 		hue: 210, // Default hue for the theme color, from 0 to 360. e.g. crimson: 10, slate: 210, cyan: 250
@@ -50,7 +50,7 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "", // 留空则不显示头像，仅展示极简文字名片
 	name: "wsthtk",
-	bio: "写点代码、工具和随手记。",
+	bio: "喜欢软件的 CS 学生。",
 	links: [
 		{
 			name: "GitHub",
